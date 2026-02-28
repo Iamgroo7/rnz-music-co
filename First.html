@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RNZ Music Co. — Premium Guitars & Bass</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Second.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-inner">
+
+      <a href="#" class="logo-wrap">
+        <img
+          src="RNZ Music Co.png"
+          alt="RNZ Music Co."
+          class="logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <span class="logo-text" style="display:none;">RNZ <span>Music Co.</span></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Guitars</a>
+        <a href="#products">Bass</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="nav-cart">🛒 Cart (0)</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+
+    <div class="hero-glow"></div>
+    <div class="hero-guitar-bg">🎸</div>
+
+    <div class="hero-content">
+
+      <div class="hero-text">
+        <div class="hero-eyebrow">★ Premium Instruments Store</div>
+
+        <h1>
+          <span class="line1">Find Your</span>
+          <span class="line2">Perfect</span>
+          <span class="line3">Tone.</span>
+        </h1>
+
+        <p class="hero-sub">
+          Premium Guitars and Bass for Every Musician —
+          from bedroom players to stage performers.
+          Explore Cort, Fender, Sire and more.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="btn-primary">Shop Now</a>
+          <a href="#about" class="btn-secondary">Our Story</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item"><strong>500+</strong><span>Instruments</span></div>
+          <div class="stat-item"><strong>3,000+</strong><span>Happy Players</span></div>
+          <div class="stat-item"><strong>10+</strong><span>Top Brands</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <span class="hero-badge-float">New Arrivals 2025</span>
+          <div class="hero-card-inner">
+            <img src="Reissue.png" alt="Guitars & Bass" style="width:100%; border-radius:10px; margin-bottom:18px;" />
+            <div class="hero-card-title">Guitars &amp; Bass</div>
+            <div class="hero-card-sub">Handpicked for every skill level</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Brand Strip -->
+  <div class="brands-strip">
+    <div class="brands-inner">
+      <span class="brand-name">Cort</span>
+      <span class="brand-dot">•</span>
+      <span class="brand-name">Fender</span>
+      <span class="brand-dot">•</span>
+      <span class="brand-name">Sire</span>     
+    </div>
+  </div>
+
+  <!-- Featured Products Section -->
+  <section id="products" class="products-section">
+    <div class="container">
+
+      <div class="section-header">
+        <div>
+          <span class="section-label">✦ Hand-Picked Gear</span>
+          <h2 class="section-title">Featured <span>Instruments</span></h2>
+        </div>
+      </div>
+
+      <div class="filter-wrapper">
+
+        <input type="radio" name="filter" id="filter-all"    class="filter-radio" checked />
+        <input type="radio" name="filter" id="filter-guitar" class="filter-radio" />
+        <input type="radio" name="filter" id="filter-bass"   class="filter-radio" />
+
+        <div class="filter-tabs">
+          <label for="filter-all"    class="filter-tab">All</label>
+          <label for="filter-guitar" class="filter-tab">Guitars</label>
+          <label for="filter-bass"   class="filter-tab">Bass</label>
+        </div>
+
+        <div class="products-grid">
+
+          <!-- Product 1 -->
+          <div class="product-card card-guitar">
+            <div class="product-img">
+              <img src="images/Stratocaster.jpg" alt="Fender Player Stratocaster" />
+              <span class="product-badge badge-hot">Bestseller</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Fender</p>
+              <h3 class="product-name">Player Stratocaster</h3>
+              <p class="product-type">Electric Guitar · Sunburst</p>
+              <div class="product-stars">★★★★★</div>
+              <div class="product-footer">
+                <div class="product-price"><del>₱49,999</del> ₱42,500</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card card-guitar">
+            <div class="product-img">
+              <img src="images/Duality2.jpg" alt="Cort X700 Duality II" />
+              <span class="product-badge badge-new">New</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cort</p>
+              <h3 class="product-name">X700 Duality II</h3>
+              <p class="product-type">Electric Guitar · Black Satin</p>
+              <div class="product-stars">★★★★★</div>
+              <div class="product-footer">
+                <div class="product-price">₱35,000</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card card-bass">
+            <div class="product-img">
+              <img src="images/V7.jpg" alt="Sire Marcus Miller V7" />
+              <span class="product-badge badge-popular">Popular</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Sire</p>
+              <h3 class="product-name">Marcus Miller V7</h3>
+              <p class="product-type">Bass Guitar · 4-String · Alder</p>
+              <div class="product-stars">★★★★★</div>
+              <div class="product-footer">
+                <div class="product-price">₱28,500</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card card-guitar">
+            <div class="product-img">
+              <img src="images/G300Pro.jpg" alt="Cort G300 Pro" />
+              <span class="product-badge badge-sale">Sale</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cort</p>
+              <h3 class="product-name">G300 Pro</h3>
+              <p class="product-type">Electric Guitar · Trans Blue</p>
+              <div class="product-stars">★★★★☆</div>
+              <div class="product-footer">
+                <div class="product-price"><del>₱22,000</del> ₱17,800</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card card-bass">
+            <div class="product-img">
+              <img src="images/JazzBass.jpg" alt="Fender Player Jazz Bass" />
+              <span class="product-badge badge-new">New</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Fender</p>
+              <h3 class="product-name">Player Jazz Bass</h3>
+              <p class="product-type">Bass Guitar · 4-String · 3-Tone Sunburst</p>
+              <div class="product-stars">★★★★★</div>
+              <div class="product-footer">
+                <div class="product-price">₱45,000</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card card-guitar">
+            <div class="product-img">
+              <img src="images/S3.jpg" alt="Sire Larry Carlton S3" />
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Sire</p>
+              <h3 class="product-name">Larry Carlton S3</h3>
+              <p class="product-type">Electric Guitar · Trans Black</p>
+              <div class="product-stars">★★★★★</div>
+              <div class="product-footer">
+                <div class="product-price">₱24,900</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card card-bass">
+            <div class="product-img">
+              <img src="images/B5plus.jpg" alt="Cort Artisan B5 Plus" />
+              <span class="product-badge badge-hot">Hot</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Cort</p>
+              <h3 class="product-name">Artisan B5 Plus</h3>
+              <p class="product-type">Bass Guitar · 5-String · Open Pore Burst</p>
+              <div class="product-stars">★★★★★</div>
+              <div class="product-footer">
+                <div class="product-price"><del>₱38,000</del> ₱31,500</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card card-guitar">
+            <div class="product-img">
+              <img src="images/Telecaster.jpg" alt="Fender Classic 60s Telecaster" />
+              <span class="product-badge badge-sale">Sale</span>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Fender</p>
+              <h3 class="product-name">Classic 60s Telecaster</h3>
+              <p class="product-type">Electric Guitar · Vintage Blonde</p>
+              <div class="product-stars">★★★★☆</div>
+              <div class="product-footer">
+                <div class="product-price"><del>₱55,000</del> ₱46,800</div>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Promo Banner -->
+  <section class="promo-section">
+    <div class="promo-banner">
+
+      <div class="promo-text">
+        <span class="promo-tag">✦ Limited Time Offer</span>
+        <h2>Get <span>20% Off</span> Your First Order</h2>
+        <p>
+          Use the code below at checkout and save on your first instrument purchase.
+          Free shipping on all orders over ₱5,000. Valid until March 31, 2025.
+        </p>
+        <div class="promo-code-row">
+          <span class="promo-code">RNZ20FIRST</span>
+          <a href="#products" class="btn-primary">Shop Now</a>
+        </div>
+      </div>
+
+      <div class="promo-visual">
+        <div class="promo-circle">
+          <span class="promo-pct">20%</span>
+          <span class="promo-off">OFF</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Testimonials Section -->
+  <section id="about" class="testimonials-section">
+    <div class="container">
+
+      <div class="section-header center">
+        <span class="section-label">✦ Customer Reviews</span>
+        <h2 class="section-title">What <span>Players</span> Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Got my Sire Marcus Miller V7 from RNZ Music Co. and I'm absolutely blown away.
+            The setup was perfect out of the box and the price was unbeatable. Super fast delivery too PALDO!"
+          </p>
+          <div class="testi-author"> 
+            <div class="testi-avatar">
+              <img src="M.png" alt="Miguel Santos" /> 
+            </div>
+            <div class="testi-info">
+              <strong>Miguel Santos</strong>
+              <span>Bassist · Quezon City</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            "Ordered the Fender Player Stratocaster and it arrived in perfect condition.
+            The team helped me choose the right model for my style. This is now my go-to music store."
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar">
+                <img src="C.png" alt="Carla Reyes" />
+            </div>
+            <div class="testi-info">
+              <strong>Carla Reyes</strong>
+              <span>Guitarist · Baguio City</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">
+            " Maganda sya, di na ulit kakain ng 6 months!"
+          </p>
+          <div class="testi-author">
+             <div class="testi-avatar">
+                <img src="J.png" alt="Jericho Cruz" />
+             </div>
+            <div class="testi-info">
+              <strong>Jericho Cruz</strong>
+              <span>Session Bassist · Manila</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-inner">
+
+      <div class="footer-top">
+
+        <div class="footer-brand-col">
+          <a href="#" class="footer-logo">RNZ <span>Music Co.</span></a>
+          <p>Premium guitars &amp; bass for every musician in the Philippines.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p>📧 info@rnzmusicco.com</p>
+          <p>📞 +63 912 345 6789</p>
+          <p>📍 Baguio City, Philippines</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <div class="social-row">
+            <a href="#" class="social-btn" title="Facebook">FB</a>
+            <a href="#" class="social-btn" title="Instagram">IG</a>
+            <a href="#" class="social-btn" title="YouTube">YT</a>
+            <a href="#" class="social-btn" title="TikTok">TK</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 RNZ Music Co. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
